@@ -1,0 +1,6 @@
+{
+  "name": "BusinessOS AI",
+  "description": "The Complete Business Operating System PaaS — ERP, CRM, HR, Finance, Projects, AI Business Brain & Automation in one unified platform.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
